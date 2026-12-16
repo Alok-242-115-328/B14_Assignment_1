@@ -2,6 +2,10 @@
 
 ## Project: DEVCONF 2026 Landing Page
 
+## 🚀 Live Website
+
+👉 **[https://devconf26-a.netlify.app/](https://devconf26-a.netlify.app/)**
+
 ### 1. Overall Structure & Layout
 Prompt: "Create a responsive landing page for a developer conference named DEVCONF 2026 using HTML and CSS. Include a navbar, hero section, speakers grid, pricing cards, workshop registration section, and footer. Use a modern blue-and-dark theme."
 
