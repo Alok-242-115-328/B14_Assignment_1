@@ -387,3 +387,50 @@ body {
     color: #94a3b8;
     font-size: 14px;
 }
+
+
+.placeholder-section {
+    padding: 80px 40px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.placeholder-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.placeholder-badge {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.placeholder-title {
+    font-size: 30px;
+    color: #0f172a;
+    margin: 12px 0 15px 0;
+}
+
+.placeholder-desc {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.placeholder-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.placeholder-btn:hover {
+    background-color: #1d4ed8;
+}
